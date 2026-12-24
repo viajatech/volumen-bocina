@@ -1,0 +1,12 @@
+# Binarios de prueba y la app armada: se regeneran con compilar.sh y construir.sh
+armada/
+pruebas/banco
+pruebas/banco_corto
+pruebas/banco_ciego
+pruebas/ciclos
+pruebas/duplex
+pruebas/espia
+pruebas/filtro
+pruebas/tono
+pruebas/prueba_modelo
+.DS_Store
